@@ -25,3 +25,9 @@ html[data-theme="dark"] .company-logo .sea-color{clip-path:inset(0 0 45% 0)}
 html[data-theme="dark"] .company-logo .sea-letters{display:block;clip-path:inset(55% 0 0 0);filter:brightness(0) invert(1)}
 .timeline-row>div:last-child{min-width:0}
 @media(max-width:510px){.timeline-row{gap:9px}.institution-logo{width:53px;height:48px}.company-logo{width:58px;height:58px;flex-basis:58px}}
+
+/* Le parcours précède les projets ; le contact reste en pied de page. */
+.contact-grid{grid-template-columns:1fr;margin-top:12px}
+.profile-grid.contact-grid>.contact{grid-column:1/-1}
+@media (min-width:781px) and (max-width:1100px){.profile-grid>.skills{grid-column:span 12}.skills .skills-groups{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media (min-width:511px) and (max-width:780px){.profile-grid>.skills{grid-column:span 2}.skills .skills-groups{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
