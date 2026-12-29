@@ -105,3 +105,9 @@ html[data-theme="dark"] .company-logo .sea-letters{display:block;clip-path:inset
   .hero h1{font-size:clamp(28px,2.4vw,36px)}
   .intro-grid .availability{padding:14px}
 }
+
+@media(min-width:1000px) and (max-height:740px){
+  #parcours.section-heading .eyebrow{display:none}
+  #parcours.section-heading h2{margin-top:0}
+  #parcours.section-heading{margin-top:12px}
+}
