@@ -1,475 +1,81 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="fr" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="style.css" type="text/css" media="screen" rel="stylesheet" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <title>Portfolio - SINGH Mankarn</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Mankarn Singh, étudiant ingénieur à ESIEE Paris. Cybersécurité, systèmes et réseaux.">
+<title>Mankarn Singh — Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-
-    <video autoplay muted loop playsinline class="background-video">
-        <source src="img/66423-517408349.mp4" type="video/mp4">
-    </video>
-
-    <nav class="navbar">
-        <ul>
-            <li><a href="#accueil">Accueil</a></li>
-            <li><a href="#parcours">Parcours</a></li>
-            <li><a href="#competences">Compétences</a></li>
-            <li><a href="#projets">Mes Projets</a></li>
-            <li><a href="#contact">Contactez-moi</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section id="accueil" class="section hero-section">
-            <div class="hero-container">
-                <div class="hero-left">
-                    <img src="img/Logo.png" alt="Logo" class="hero-logo">
-                    <h1>SINGH Mankarn</h1>
-                    <h2>Étudiant en BUT Réseaux & Télécommunications</h2>
-                </div>
-
-                <div class="hero-right">
-                    <p>
-                        Je suis étudiant en deuxième année de <strong>BUT Réseaux & Télécommunications</strong>,
-                        avec un profil orienté réseaux, cybersécurité, administration système et développement web.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#projets" class="btn-primary">Voir mes projets</a>
-                        <a href="#contact" class="btn-secondary">Me contacter</a>
-                    </div>
-                    <div class="hero-stats">
-                        <div><strong>R&T</strong><span>Réseaux</span></div>
-                        <div><strong>Cyber</strong><span>Sécurité</span></div>
-                        <div><strong>Web</strong><span>HTML/CSS/Python</span></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="parcours" class="section parcours-section">
-            <div class="parcours-wrapper">
-                <div class="section-heading">
-                    <h2>Parcours</h2>
-                </div>
-
-                <div class="timeline">
-                    <div class="timeline-item right">
-                        <div class="timeline-card">
-                            <span class="timeline-date">Objectif à Partir de 2026/2027</span>
-                            <h3>ESIEE Paris</h3>
-                            <p>
-                                <strong>ESIEE Paris</strong> est une école d'ingénieurs française située à la Cité Descartes, 
-                                sur le campus de Marne-la-Vallée.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item left">
-                        <div class="timeline-card highlight-card">
-                            <span class="timeline-date">20/04/2026 - 12/06/2026</span>
-                            <h3>Stage en Développement Web & Cybersécurité (Expert SEA)</h3>
-                            <p>
-                                Développement d'applications sécurisées, 
-                                montée en compétences sur React, Firebase et les API, analyse de logs et du trafic, 
-                                détection d'anomalies et participation à la protection des comptes clients.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item right">
-                        <div class="timeline-card">
-                            <span class="timeline-date">2024 - 2026</span>
-                            <h3>BUT Réseaux & Télécommunications</h3>
-                            <p>
-                                Formation suivie à l'<strong>Université Sorbonne Paris Nord</strong>,
-                                avec une montée en compétences en administration systèmes,
-                                réseaux, virtualisation et sécurité informatique.
-                            </p>
-                        </div>
-                    </div>  
-
-                    <div class="timeline-item left">
-                        <div class="timeline-card">
-                            <span class="timeline-date">2024</span>
-                            <h3>Baccalauréat Général</h3>
-                            <p>
-                                Obtention du baccalauréat avec la mention <strong>Assez Bien</strong>,
-                                avec les spécialités <strong>Mathématiques</strong>, <strong>NSI</strong>
-                                et <strong>Physique-Chimie</strong>.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== COMPÉTENCES ===== -->
-        <section id="competences" class="section comp-section">
-            <div class="comp-wrapper">
-                <div class="section-heading">
-                    <h2>Compétences</h2>
-                    <p>Acquises au fil de mon BUT R&T — réseaux, programmation, cybersécurité et télécommunications.</p>
-                </div>
-
-                <!-- CATÉGORIE 1 : Réseaux & Administration -->
-                <div class="comp-category" data-open="true">
-                    <button class="comp-cat-header" onclick="toggleCategory(this)">
-                        <div class="comp-cat-left">
-                            <span class="comp-cat-icon">🌐</span>
-                            <span class="comp-cat-title">Réseaux & Administration Système</span>
-                        </div>
-                        <svg class="comp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
-                    <div class="comp-cat-body">
-                        <div class="comp-grid">
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Fondamentaux</span>
-                                    <h4>Adressage IP & Routage</h4>
-                                </div>
-                                <p>Configuration du routage statique, planification d'adresses IPv4 et IPv6, gestion des interfaces réseau et sous-réseaux. Appris en R101, R102 et R201.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">LAN</span>
-                                    <h4>VLAN & Commutation</h4>
-                                </div>
-                                <p>Mise en place de VLAN, routage inter-VLAN, sécurité de niveau 2 et détection d'attaques MAC spoofing. Pratiqué en R103.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Linux</span>
-                                    <h4>Administration Système</h4>
-                                </div>
-                                <p>Gestion des utilisateurs, processus, scripts shell, variables d'environnement et installation de machines virtuelles sous Debian/Linux. Modules R108, R202.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Services</span>
-                                    <h4>Services Réseau (DNS, DHCP, Mail)</h4>
-                                </div>
-                                <p>Déploiement de serveurs DNS (Bind9), DHCP, Postfix (SMTP), Dovecot (IMAP/POP3), NAT avec iptables, et analyse de trafic Wireshark. Module R203, R3.03.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Automatisation</span>
-                                    <h4>Scripts Bash & Automatisation</h4>
-                                </div>
-                                <p>Création de scripts Bash avec conditions, boucles, redirections, pipes, cron, scp/rsync pour les sauvegardes et gestion des services système.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Réseaux cellulaires</span>
-                                    <h4>Planification Radio & GSM/UMTS</h4>
-                                </div>
-                                <p>Simulation de réseaux cellulaires avec Radio Mobile, étude de couverture, gestion des fréquences, modèle Longley-Rice. Module R4.04.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATÉGORIE 2 : Cybersécurité -->
-                <div class="comp-category">
-                    <button class="comp-cat-header" onclick="toggleCategory(this)">
-                        <div class="comp-cat-left">
-                            <span class="comp-cat-icon">🔐</span>
-                            <span class="comp-cat-title">Cybersécurité</span>
-                        </div>
-                        <svg class="comp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
-                    <div class="comp-cat-body" style="display:none">
-                        <div class="comp-grid">
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Firewall</span>
-                                    <h4>Pare-feu & Filtrage</h4>
-                                </div>
-                                <p>Configuration de règles iptables (filter, nat), SNAT/DNAT, redirection de ports, mise en place de DMZ et politiques de filtrage réseau. Module R4.01.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">VPN</span>
-                                    <h4>Tunnels VPN</h4>
-                                </div>
-                                <p>Configuration d'OpenVPN niveau 2 et niveau 3, segmentation réseau via tunnels chiffrés, gestion des certificats RSA avec OpenSSL.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">IDS/IPS</span>
-                                    <h4>Détection d'Intrusions</h4>
-                                </div>
-                                <p>Utilisation de Snort pour la détection d'intrusions, fail2ban pour le blocage automatique, corrélation IDS/IPS, analyse des logs système (/var/log).</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Cryptographie</span>
-                                    <h4>Cryptographie & Chiffrement</h4>
-                                </div>
-                                <p>Implémentation de RSA, Diffie-Hellman, signature numérique en Python. Arithmétique modulaire, attaques par fréquence/force brute, bases de la cryptographie quantique. Module R4.10.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">BDD Sécurisée</span>
-                                    <h4>Sécurité des Bases de Données</h4>
-                                </div>
-                                <p>Prévention des injections SQL, requêtes paramétrées, gestion des rôles et privilèges PostgreSQL, analyse de vulnérabilités. Module R3.10.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATÉGORIE 3 : Programmation -->
-                <div class="comp-category">
-                    <button class="comp-cat-header" onclick="toggleCategory(this)">
-                        <div class="comp-cat-left">
-                            <span class="comp-cat-icon">💻</span>
-                            <span class="comp-cat-title">Programmation</span>
-                        </div>
-                        <svg class="comp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
-                    <div class="comp-cat-body" style="display:none">
-                        <div class="comp-grid">
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Python</span>
-                                    <h4>Python</h4>
-                                </div>
-                                <p>Langage principal tout au long du cursus : scripts d'automatisation, POO (classes, héritage, UML), algorithmes de graphes (BFS/DFS), gestion de fichiers JSON, requêtes SQL via psycopg2, chiffrement RSA, threading et envoi de mails automatisé.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Programmation Concurrente</span>
-                                    <h4>Threads & Concurrence</h4>
-                                </div>
-                                <p>Module threading Python : création de threads, synchronisation (Lock, join), files bornées, modèles producteur/consommateur, simulation d'un switch Ethernet (couche 2). Module R3.09.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Web</span>
-                                    <h4>Développement Web</h4>
-                                </div>
-                                <p>HTML/CSS sémantique (R109), PHP côté serveur avec bases de données (R209), développement d'un portfolio web complet. Stage : React, Firebase et intégrations API.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Bases de données</span>
-                                    <h4>SQL & PostgreSQL</h4>
-                                </div>
-                                <p>Conception de schémas relationnels, requêtes SELECT/INSERT/UPDATE/DELETE, jointures, gestion des rôles et droits, administration via psql sous Linux. Modules R207, R3.10.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Simulation</span>
-                                    <h4>Matlab & Simulation</h4>
-                                </div>
-                                <p>Simulation de systèmes de transmission sous Matlab : FFT/iFFT, génération de signaux, analyse temporelle et fréquentielle, implémentation OFDM et CDMA. Module R4.02.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATÉGORIE 4 : Télécommunications & Signal -->
-                <div class="comp-category">
-                    <button class="comp-cat-header" onclick="toggleCategory(this)">
-                        <div class="comp-cat-left">
-                            <span class="comp-cat-icon">📡</span>
-                            <span class="comp-cat-title">Télécommunications & Traitement du Signal</span>
-                        </div>
-                        <svg class="comp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
-                    <div class="comp-cat-body" style="display:none">
-                        <div class="comp-grid">
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Signal</span>
-                                    <h4>Traitement du Signal</h4>
-                                </div>
-                                <p>Série de Fourier, filtres RC/RLC, conversion analogique-numérique, aliasing, analyse de spectres de signaux échantillonnés. Modules R205, R206.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Modulations</span>
-                                    <h4>Chaînes de Transmission Numérique</h4>
-                                </div>
-                                <p>Codages NRZ, RZ, AMI, Manchester, modulations ASK/PSK/QAM/OFDM/CDMA, diagramme de l'œil, constellations IQ, rapport signal/bruit. Modules R3.05, R4.02.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Ondes EM</span>
-                                    <h4>Ondes & Électromagnétisme</h4>
-                                </div>
-                                <p>Propagation des ondes en 1D/2D/3D, réflexion, interférences (Young), équations de Maxwell, vecteur de Poynting, modélisation mathématique d'ondes planes harmoniques.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">RF</span>
-                                    <h4>Physique des Télécoms & Lignes RF</h4>
-                                </div>
-                                <p>Coefficient de réflexion (Γ), paramètres S (S11), ROS, abaque de Smith, adaptation d'impédance (stub, quart d'onde), caractérisation d'antennes (dipôle, Yagi). Module R4.03.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATÉGORIE 5 : Fibre Optique -->
-                <div class="comp-category">
-                    <button class="comp-cat-header" onclick="toggleCategory(this)">
-                        <div class="comp-cat-left">
-                            <span class="comp-cat-icon">🔦</span>
-                            <span class="comp-cat-title">Fibre Optique & Réseaux d'Accès</span>
-                        </div>
-                        <svg class="comp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
-                    <div class="comp-cat-body" style="display:none">
-                        <div class="comp-grid">
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Mesures</span>
-                                    <h4>Mesures Optiques & OTDR</h4>
-                                </div>
-                                <p>Mesures de puissance (dBm), atténuation linéique, utilisation d'un OTDR pour localiser les défauts (connecteurs, soudures, micro-courbures), analyse de réflectogrammes.</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Raccordement</span>
-                                    <h4>Soudure & Installation Fibre</h4>
-                                </div>
-                                <p>Dénudage, clivage, soudure par fusion, installation de pigtail, qualité de soudure (< 0,1 dB), organisation d'infrastructure FTTH (boîtier d'étage, BPI, PTO).</p>
-                            </div>
-
-                            <div class="comp-card">
-                                <div class="comp-card-header">
-                                    <span class="comp-badge">Architecture</span>
-                                    <h4>Réseaux d'Accès Optiques</h4>
-                                </div>
-                                <p>Architectures FTTH, P2P, PON/GPON, identification des éléments (NRO, coupleurs, PTO), manipulation de composants optiques passifs, recette de liaison optique. Module R3.07.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ===== PROJETS ===== -->
-        <section id="projets" class="section projets-section">
-            <div class="projets-wrapper">
-                <div class="section-heading">
-                    <span class="section-tag">Réalisations</span>
-                    <h2>Mes Projets</h2>
-                    <p>Une sélection de projets réalisés en formation, en autonomie et pendant ma montée en compétences.</p>
-                </div>
-                <div class="projects-grid">
-                    <article class="project-card featured-project">
-                        <div class="project-top"><span class="project-number">01</span><span class="project-status">Projet web</span></div>
-                        <h3>Portfolio numérique</h3>
-                        <p>Conception d’un portfolio professionnel sombre et responsive pour présenter mon parcours, mes compétences et mes productions.</p>
-                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
-                    </article>
-                    <article class="project-card">
-                        <div class="project-top"><span class="project-number">02</span><span class="project-status">Réseaux</span></div>
-                        <h3>Infrastructure réseau sécurisée</h3>
-                        <p>Mise en place d’une architecture avec VLAN, routage, règles de filtrage, NAT, DMZ et analyse des flux réseau.</p>
-                        <div class="project-tags"><span>VLAN</span><span>iptables</span><span>Wireshark</span></div>
-                    </article>
-                    <article class="project-card">
-                        <div class="project-top"><span class="project-number">03</span><span class="project-status">Cybersécurité</span></div>
-                        <h3>Détection d’intrusions</h3>
-                        <p>Analyse de logs, détection de scans et attaques, configuration d’outils de défense comme Snort et fail2ban.</p>
-                        <div class="project-tags"><span>Snort</span><span>fail2ban</span><span>Logs</span></div>
-                    </article>
-                    <article class="project-card">
-                        <div class="project-top"><span class="project-number">04</span><span class="project-status">Programmation</span></div>
-                        <h3>Scripts d’automatisation</h3>
-                        <p>Création de scripts Bash et Python pour automatiser des tests réseau, des sauvegardes et des traitements de fichiers.</p>
-                        <div class="project-tags"><span>Python</span><span>Bash</span><span>Linux</span></div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== CONTACT ===== -->
-        <section id="contact" class="section contact-section">
-            <div class="contact-wrapper">
-                <div class="contact-card">
-                    <span class="section-tag">Contact</span>
-                    <h2>Contactez-moi</h2>
-                    <p>Disponible pour échanger autour d’un stage, d’un projet web, réseau ou cybersécurité.</p>
-                    <div class="contact-links">
-                        <a href="mailto:singh.mankarn.pro@gmail.com" class="contact-link"><span>Email</span><strong>singh.mankarn.pro@gmail.com</strong></a>
-                        <a href="https://www.linkedin.com/in/mankarn-singh/" target="_blank" class="contact-link"><span>LinkedIn</span><strong>linkedin/mankarn-singh</strong></a>
-                        <a href="https://github.com/mankarnsingh" target="_blank" class="contact-link"><span>GitHub</span><strong>github.com/mankarnsingh</strong></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <script>
-        function toggleCategory(button) {
-            const category = button.closest('.comp-category');
-            const body = category.querySelector('.comp-cat-body');
-            const chevron = category.querySelector('.comp-chevron');
-            const isOpen = body.style.display !== 'none';
-            body.style.display = isOpen ? 'none' : 'block';
-            category.dataset.open = isOpen ? 'false' : 'true';
-            chevron.classList.toggle('rotated', !isOpen);
-        }
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) entry.target.classList.add('is-visible');
-            });
-        }, { threshold: 0.16 });
-
-        document.querySelectorAll('.timeline-card, .comp-category, .project-card, .contact-card, .hero-right').forEach(el => {
-            el.classList.add('reveal');
-            observer.observe(el);
-        });
-    </script>
+<div class="shell">
+<header>
+<a class="brand" href="#accueil" aria-label="Mankarn Singh, accueil"><span class="brandmark">ms<span>.</span></span><span class="brand-name">Mankarn Singh</span></a>
+<nav aria-label="Navigation principale"><a href="#accueil" class="selected">Accueil</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a></nav>
+<div class="header-end"><button class="icon-button theme-toggle" aria-label="Basculer le thème" title="Changer le thème"><span class="theme-glyph">☼</span></button><a class="header-contact" href="#contact">Contact</a></div>
+</header>
+<main id="accueil">
+<div class="section-top"><div class="section-label"><span class="tiny-dot"></span> PORTFOLIO PERSONNEL</div><span class="section-right">Île-de-France, France</span></div>
+<section class="bento intro-grid" aria-label="Présentation">
+<article class="card hero">
+<div class="intro-meta"><span class="mini-avatar">MS<span>.</span></span><div><strong>Salut, moi c'est Mankarn.</strong><span>Étudiant ingénieur à ESIEE Paris</span></div></div>
+<div class="hero-copy"><h1>Construire.<br>Sécuriser.<br><em>Comprendre.</em></h1><p>Je m'intéresse à la cybersécurité, aux systèmes et aux réseaux — de la conception d'une infrastructure à sa protection.</p></div>
+<div class="hero-bottom"><a class="solid-btn" href="#projets">Découvrir mes projets</a><a class="outline-btn" href="assets/CV_Mankarn_Singh.pdf" target="_blank" rel="noopener">Mon CV <span class="download-symbol">↧</span></a></div>
+</article>
+<article class="card lab">
+<div class="lab-image" role="img" aria-label="Illustration d'un laboratoire réseau, baies et câblage informatique"></div>
+<div class="lab-shade"></div>
+<div class="lab-content"><span class="eyebrow light">MES DOMAINES</span><h2>De la couche réseau<br>à la sécurité web.</h2><div class="lab-chips"><span>Network</span><span>Security</span><span>Systems</span></div></div>
+</article>
+<article class="card availability">
+<span class="status"><i></i> À la recherche d'une alternance</span>
+<div><span class="date">Sept.<br>2027</span><p>Cybersécurité · Systèmes &amp; réseaux</p></div>
+<div class="availability-footer"><span>24 mois</span><span>Rythme par blocs</span></div>
+</article>
+</section>
+<div class="section-heading" id="projets"><div><span class="eyebrow">MES RÉALISATIONS</span><h2>Projets sélectionnés<span>.</span></h2></div><p>Des travaux concrets, du réseau à l'électronique.</p></div>
+<section class="bento projects-grid" aria-label="Projets">
+<button class="card project network" data-project="network">
+<div class="project-top"><span class="tag">Systèmes &amp; réseaux</span><span class="open-icon" aria-hidden="true">+</span></div>
+<div class="project-visual network-visual" aria-hidden="true">
+<div class="topo"><div class="topo-hub"><span class="device-icon">▥</span><span>Routeur</span></div><div class="wire"></div><div class="topo-switch">▤ <span>Switch</span></div><div class="branch"></div><div class="topo-nodes"><div><span>▣</span><small>VLAN 10</small></div><div><span>▣</span><small>VLAN 20</small></div><div><span>▥</span><small>Services</small></div></div></div>
+</div>
+<div class="project-copy"><h3>Infrastructure réseau</h3><p>VLAN, adressage, services et filtrage.</p></div>
+</button>
+<button class="card project scan" data-project="scan">
+<div class="project-top"><span class="tag">Cybersécurité</span><span class="open-icon" aria-hidden="true">+</span></div>
+<div class="project-visual terminal-visual" aria-hidden="true"><div class="terminal"><div class="terminal-title"><span></span><span></span><span></span><b>LAB / VULNERABILITY</b></div><div class="terminal-lines"><div><span class="prompt">$</span> Analyse du lab</div><div class="term-dim">Kali Linux · Nessus</div><div><span class="prompt">✓</span> Détection</div><div><span class="prompt">✓</span> Évaluation</div><div><span class="prompt">✓</span> Priorisation<span class="caret"></span></div></div></div></div>
+<div class="project-copy"><h3>Analyse de vulnérabilités</h3><p>Environnement virtualisé et Nessus.</p></div>
+</button>
+<button class="card project zones" data-project="zones">
+<div class="project-top"><span class="tag">Architecture sécurisée</span><span class="open-icon" aria-hidden="true">+</span></div>
+<div class="project-visual zone-visual" aria-hidden="true"><div class="zone-diagram"><div class="zone wan">Internet<span>WAN</span></div><div class="zone-wire"></div><div class="firewall"><span class="firewall-grid"></span>Firewall</div><div class="zone-branch"></div><div class="zone-pair"><div class="zone lan">LAN<span>Interne</span></div><div class="zone dmz">DMZ<span>Services</span></div></div></div></div>
+<div class="project-copy"><h3>Architecture multi-zones</h3><p>Segmentation LAN/DMZ et conception.</p></div>
+</button>
+<button class="card project fpga" data-project="fpga">
+<div class="project-top"><span class="tag">Électronique numérique</span><span class="open-icon" aria-hidden="true">+</span></div>
+<div class="project-visual fpga-visual" aria-hidden="true"><div class="board"><div class="board-grid"></div><span class="board-chip">FPGA<br><small>ARTIX-7</small></span><div class="board-displays"><span>6</span><span>2</span></div><span class="board-port"></span><div class="board-leds"><i></i><i></i><i></i><i></i><i></i></div><span class="board-name">BASYS 3</span></div></div>
+<div class="project-copy"><h3>Jeu de dés sur FPGA</h3><p>VHDL, machine à états et Basys 3.</p></div>
+</button>
+</section>
+<div class="section-heading" id="parcours"><div><span class="eyebrow">MON PROFIL</span><h2>Parcours &amp; compétences<span>.</span></h2></div></div>
+<section class="bento profile-grid" aria-label="Parcours et compétences">
+<article class="card journey">
+<span class="eyebrow">FORMATION</span><h3>Mon parcours</h3>
+<div class="timeline">
+<div class="timeline-row"><div class="timeline-dot current"></div><img class="institution-logo institution-logo--esiee" src="assets/logos/esiee.png" alt="" width="44" height="44"><div><strong>ESIEE Paris</strong><p>Cycle ingénieur · 1re année</p><span>Depuis 2026</span></div></div>
+<div class="timeline-row"><div class="timeline-dot"></div><img class="institution-logo institution-logo--uspn" src="assets/logos/sorbonne-paris-nord.png" alt="" width="44" height="44"><div><strong>Université Sorbonne Paris Nord</strong><p>BUT Réseaux &amp; Télécommunications, parcours cybersécurité</p><span>2024 – 2026 · S1 : 9e/90, S2 : 10e/90</span></div></div>
+<div class="timeline-row"><div class="timeline-dot"></div><img class="institution-logo institution-logo--lasalle" src="assets/logos/la-salle.png" alt="" width="44" height="44"><div><strong>La Salle Saint-Rosaire</strong><p>Baccalauréat général · Mention assez bien</p><span>2024 · Maths, NSI, Physique-chimie</span></div></div>
+</div></article>
+<article class="card experience"><div class="experience-top"><span class="eyebrow">EXPÉRIENCE</span><span class="tag">2026 · 2 mois</span></div><div class="experience-title"><span class="company-logo" aria-hidden="true"><img class="sea-color" src="assets/logos/sea-agency.png" alt="" width="64" height="64"><img class="sea-letters" src="assets/logos/sea-agency.png" alt="" width="64" height="64"></span><div><h3>SEA Agency</h3><p>Stagiaire cybersécurité web</p></div></div><p>Première expérience en sécurité applicative : sécurisation des formulaires et des API, protection des clés et en-têtes HTTP, gestion DNS et HTTPS.</p><div class="experience-bottom"><div><strong>12</strong><span>projets Vercel déployés et suivis</span></div><button class="outline-btn" data-project="stage">Découvrir le stage</button></div></article>
+<article class="card skills"><span class="eyebrow">TECH STACK</span><h3>Mes outils</h3><div class="skills-groups"><div><span>Systèmes &amp; réseaux</span><div class="pills"><span>Linux</span><span>Wireshark</span><span>VLAN</span><span>DNS</span><span>GNS3</span></div></div><div><span>Cybersécurité</span><div class="pills"><span>Nessus</span><span>iptables</span><span>ACL</span></div></div><div><span>Développement</span><div class="pills"><span>Python</span><span>React</span><span>TypeScript</span><span>Git</span><span>VHDL</span></div></div></div><button class="text-btn" data-project="skills">Toutes mes compétences <span>+</span></button></article>
+<article class="card contact" id="contact"><div><span class="eyebrow">CONTACT</span><h2>On fait <br>connaissance<span>?</span></h2><p>Une alternance, un projet ou simplement une discussion autour de l'informatique ?</p></div><div class="contact-actions"><a class="solid-btn" href="mailto:singh.mankarn.pro@gmail.com">M'envoyer un e-mail</a><button class="outline-btn copy-email" data-copy="singh.mankarn.pro@gmail.com">Copier mon adresse</button><a class="linkedin" href="https://www.linkedin.com/in/mankarn-singh/" target="_blank" rel="noopener" aria-label="Profil LinkedIn de Mankarn Singh"><span>in</span> LinkedIn</a></div><div class="contact-confirm" role="status" aria-live="polite"></div></article>
+</section>
+</main>
+<footer><span>© 2026 Mankarn Singh</span><a href="#accueil">Retour en haut ↑</a></footer>
+</div>
+<dialog class="detail-dialog" aria-labelledby="modal-title"><article class="detail"><button class="close-dialog" aria-label="Fermer">×</button><span class="eyebrow modal-eyebrow"></span><h2 id="modal-title"></h2><p class="modal-intro"></p><div class="modal-body"></div><div class="modal-tags"></div><div class="modal-note"></div></article></dialog>
 </body>
 </html>
