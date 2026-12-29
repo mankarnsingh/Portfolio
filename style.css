@@ -31,3 +31,77 @@ html[data-theme="dark"] .company-logo .sea-letters{display:block;clip-path:inset
 .profile-grid.contact-grid>.contact{grid-column:1/-1}
 @media (min-width:781px) and (max-width:1100px){.profile-grid>.skills{grid-column:span 12}.skills .skills-groups{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
 @media (min-width:511px) and (max-width:780px){.profile-grid>.skills{grid-column:span 2}.skills .skills-groups{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+
+/* Sur ordinateur, parcours et compétences tiennent dans le premier écran. */
+@media (min-width:1000px){
+  .shell{padding-top:12px}
+  header{height:44px;margin-bottom:12px}
+  .section-top{margin-bottom:8px}
+  .intro-grid{min-height:0;grid-template-columns:repeat(12,minmax(0,1fr))}
+  .hero{grid-column:span 5;padding:14px 18px;gap:10px}
+  .intro-meta{gap:9px}
+  .mini-avatar{width:34px;height:34px;border-radius:9px;font-size:15px}
+  .mini-avatar span{bottom:4px;right:4px}
+  .intro-meta strong{font-size:13px}
+  .intro-meta div span{font-size:11.5px}
+  .hero h1{font-size:clamp(28px,2.7vw,39px);line-height:1.04;letter-spacing:-1.7px}
+  .hero h1 br:first-of-type{display:none}
+  .hero-copy p{margin-top:7px;font-size:13px;line-height:1.38}
+  .hero-bottom a{min-height:34px;font-size:12px;padding:7px 10px}
+  .lab{min-height:0}
+  .lab-content{left:18px;right:14px;bottom:15px}
+  .lab-content h2{font-size:clamp(20px,2.1vw,27px);margin:5px 0 10px}
+  .availability{padding:16px;gap:12px}
+  .availability .date{font-size:clamp(29px,3vw,44px);letter-spacing:-1.8px}
+  .availability .date br{display:none}
+  .availability p{margin-top:7px;font-size:13px}
+  .availability-footer span{padding:4px 6px;font-size:11px}
+  #parcours.section-heading{margin:19px 0 10px}
+  #parcours.section-heading h2{margin-top:2px}
+  .profile-grid:not(.contact-grid){grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+  .profile-grid:not(.contact-grid)>.journey{grid-column:span 4}
+  .profile-grid:not(.contact-grid)>.experience{grid-column:span 5}
+  .profile-grid:not(.contact-grid)>.skills{grid-column:span 3}
+  .journey,.experience,.skills{padding:16px 18px}
+  .journey h3,.skills h3,.experience h3{font-size:22px;margin-top:3px;margin-bottom:10px}
+  .timeline{gap:12px;margin-top:12px}
+  .timeline-row{gap:8px}
+  .timeline-row:not(:last-child)::after{height:calc(100% + 10px)}
+  .institution-logo{width:54px;height:48px}
+  .timeline-row strong{font-size:13px}
+  .timeline-row p{font-size:12.5px;margin:2px 0}
+  .timeline-row div>span{display:block;font-size:11.5px;line-height:1.35}
+  .experience{gap:11px}
+  .experience-title{gap:10px;margin:0}
+  .experience-title h3{margin:0 0 2px}
+  .company-logo{width:52px;height:52px;flex-basis:52px}
+  .experience>p{font-size:13px;line-height:1.45}
+  .experience-bottom{gap:8px;padding-top:9px}
+  .experience-bottom strong{font-size:35px}
+  .experience-bottom>div{max-width:155px}
+  .experience-bottom .outline-btn{min-height:35px;padding:7px 10px;font-size:12px}
+  .skills .skills-groups{grid-template-columns:1fr;gap:9px}
+  .skills-groups>div>span{margin-bottom:4px}
+  .pills{gap:4px}
+  .pills span{padding:3px 5px}
+  .skills .text-btn{padding-top:10px}
+}
+@media(min-width:1000px) and (max-height:740px){
+  .section-top{display:none}
+  header{margin-bottom:10px}
+  #parcours.section-heading{margin-top:14px;margin-bottom:8px}
+  #parcours.section-heading h2{font-size:24px}
+  .journey,.experience,.skills{padding:14px 16px}
+  .timeline{gap:9px;margin-top:10px}
+  .timeline-row:not(:last-child)::after{height:calc(100% + 7px)}
+}
+@media(min-width:1000px) and (max-width:1199px){
+  .profile-grid:not(.contact-grid)>.journey{grid-column:span 5}
+  .profile-grid:not(.contact-grid)>.experience{grid-column:span 4}
+  .journey,.experience,.skills{padding-left:14px;padding-right:14px}
+}
+@media(min-width:1000px) and (max-height:740px){
+  .hero{padding:12px 16px;gap:8px}
+  .hero h1{font-size:clamp(28px,2.4vw,36px)}
+  .intro-grid .availability{padding:14px}
+}
